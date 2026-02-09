@@ -1,0 +1,15 @@
+{
+  "agent_name": "Image Generator Agent",
+  "agent_id": "6989fb02772813afd7525091",
+  "test_message": "A serene mountain landscape at sunset with purple clouds and a calm lake reflecting the sky",
+  "expected_purpose": "Image generation from text prompts",
+  "timestamp": "2026-02-09T15:20:46.930605",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Expecting value: line 1 column 1 (char 0)"
+  ],
+  "actual_response": {
+    "raw_text": "Here is a high-quality AI-generated image depicting your serene mountain landscape at sunset, with purple clouds and a calm lake perfectly reflecting the vibrant sky.\n\nYou can view or download the image here:\nSerene Mountain Sunset Landscape\n\nIf you'd like adjustments or a different style, just let me know!"
+  },
+  "raw_response": "Here is a high-quality AI-generated image depicting your serene mountain landscape at sunset, with purple clouds and a calm lake perfectly reflecting the vibrant sky.\n\nYou can view or download the image here:\nSerene Mountain Sunset Landscape\n\nIf you'd like adjustments or a different style, just let me know!"
+}

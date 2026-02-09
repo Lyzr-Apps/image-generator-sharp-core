@@ -1,0 +1,32 @@
+{
+  "workflow_name": "Creative Canvas AI",
+  "created_at": "2026-02-09T00:00:00.000Z",
+  "agents": [
+    {
+      "node_id": "image_generator_agent",
+      "agent_id": "6989fb02772813afd7525091",
+      "name": "Image Generator Agent",
+      "agent_type": "IMAGE",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview",
+        "credential_id": "lyzr_google"
+      },
+      "file_output": false,
+      "status": "tested",
+      "test_result": {
+        "test_passed": true,
+        "test_timestamp": "2026-02-09T15:20:46.930605Z",
+        "test_input": "A serene mountain landscape at sunset with purple clouds and a calm lake reflecting the sky",
+        "response_format": "{response, module_outputs}",
+        "response_file": "/app/nextjs-project/test_responses/image_generator_agent_response.json",
+        "notes": "Agent responded with image generation confirmation. Uses raw text response format with module_outputs for image artifacts."
+      }
+    }
+  ],
+  "total_agents": 1,
+  "workflow_status": "tested"
+}

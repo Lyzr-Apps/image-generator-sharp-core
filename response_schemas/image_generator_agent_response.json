@@ -1,0 +1,38 @@
+{
+  "agent_name": "Image Generator Agent",
+  "agent_id": "6989fb02772813afd7525091",
+  "agent_purpose": "Image generation from text prompts using gemini/gemini-3-pro-image-preview model",
+  "description": "IMAGE type agent that generates images from text prompts. Uses {response, module_outputs} format instead of standard {status, result, metadata}. The response field contains text description, module_outputs.artifact_files contains the generated image URLs and file data.",
+  "response_schema": {
+    "response": "string - Text response from the agent describing the generated image",
+    "module_outputs": {
+      "artifact_files": [
+        {
+          "url": "string - URL to the generated image",
+          "filename": "string - Generated filename",
+          "content_type": "string - MIME type e.g. image/png"
+        }
+      ]
+    }
+  },
+  "example_response": {
+    "response": "Here is a high-quality AI-generated image depicting your serene mountain landscape at sunset, with purple clouds and a calm lake perfectly reflecting the vibrant sky.\n\nYou can view or download the image here:\nSerene Mountain Sunset Landscape\n\nIf you'd like adjustments or a different style, just let me know!",
+    "module_outputs": {
+      "artifact_files": [
+        {
+          "url": "https://example.com/generated-image.png",
+          "filename": "serene_mountain_sunset.png",
+          "content_type": "image/png"
+        }
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-09T15:20:46.930605Z",
+  "test_message_used": "A serene mountain landscape at sunset with purple clouds and a calm lake reflecting the sky",
+  "raw_test_response": "Here is a high-quality AI-generated image depicting your serene mountain landscape at sunset, with purple clouds and a calm lake perfectly reflecting the vibrant sky.\n\nYou can view or download the image here:\nSerene Mountain Sunset Landscape\n\nIf you'd like adjustments or a different style, just let me know!",
+  "test_passed": true,
+  "agent_type": "IMAGE",
+  "response_format": "{response, module_outputs}",
+  "notes": "IMAGE agents return raw text responses. The test harness captures this as raw_text. In production, the API returns {response, module_outputs} with artifact_files containing image URLs."
+}

@@ -1,0 +1,44 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Prompt",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "image_generator_agent",
+        "type": "Agent",
+        "label": "Image Generator Agent",
+        "nodeCategory": "agent"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "image_generator_agent"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "node_id": "image_generator_agent",
+      "agent_id": "6989fb02772813afd7525091",
+      "name": "Image Generator Agent",
+      "description": "Interprets user prompts to understand desired visual elements, style, composition, and mood, then generates high-quality images matching the description",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "agent_type": "IMAGE",
+      "image_output_config": {
+        "model": "gemini/gemini-3-pro-image-preview",
+        "credential_id": "lyzr_google"
+      },
+      "file_output": false,
+      "tool_configs": [],
+      "managed_agents": []
+    }
+  ]
+}
